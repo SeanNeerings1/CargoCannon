@@ -28,6 +28,22 @@ public class PickUp : MonoBehaviour
         {
             drop();
         }
+        else if (Input.GetKey(KeyCode.E) && holding && _holdingBoxInfo != null)
+        {
+            //Check if the player is looking at a shelf
+            RaycastHit hit;
+            Debug.DrawRay(transform.position, transform.forward * _distance, Color.red, 50f);
+            if (Physics.Raycast(transform.position, transform.forward, out hit, _distance))
+            {
+                Debug.Log("Hit: " + hit.collider.gameObject.name);
+                Shelves shelf = hit.collider.gameObject.GetComponent<Shelves>();
+                if (shelf != null)
+                {
+                    Debug.Log("Storing box on shelf: " + shelf.gameObject.name);
+                    StoreBox(shelf);
+                }
+            }
+        }
     }
 
     public void Grab()

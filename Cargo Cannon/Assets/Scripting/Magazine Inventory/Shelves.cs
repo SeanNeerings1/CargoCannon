@@ -26,8 +26,9 @@ public class Shelves : MonoBehaviour
                 shelfPositions[spot.Key] = item;
 
                 //Instantiate the product on the shelf
-                GameObject productInstance = Instantiate(item.BoxPrefab, shelfPrefab.transform);
-                productInstance.transform.localPosition = spot.Key; //Set the local position to the shelf spot
+                GameObject productInstance = Instantiate(item.BoxPrefab, transform); //Instantiate the product as a child of the shelf
+                productInstance.transform.localPosition = spot.Key; //Set the position to the spot
+                
                 
                 shelfPositions[spot.Key] = item; //Update the dictionary to reflect that the spot is now occupied
 
