@@ -15,7 +15,7 @@ C:/Users/verha/Documents/CargoCannon
 -logFile
 Logs/AssetImportWorker3.log
 -srvPort
-60618
+58928
 -job-worker-count
 7
 -background-job-worker-count
@@ -59,14 +59,14 @@ C:/Users/verha/Documents/CargoCannon
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [37396]  Target information:
+Player connection [3676]  Target information:
 
-Player connection [37396]  * "[IP] 192.168.0.1 [Port] 0 [Flags] 2 [Guid] 979547334 [EditorId] 979547334 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-SGVOU1F5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [3676]  * "[IP] 192.168.0.1 [Port] 0 [Flags] 2 [Guid] 4001990921 [EditorId] 4001990921 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-SGVOU1F5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [37396]  * "[IP] 192.168.178.200 [Port] 0 [Flags] 2 [Guid] 979547334 [EditorId] 979547334 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-SGVOU1F5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [3676]  * "[IP] 192.168.178.200 [Port] 0 [Flags] 2 [Guid] 4001990921 [EditorId] 4001990921 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-SGVOU1F5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [37396] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [37396] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [3676] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3676] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -94,43 +94,43 @@ Initialize mono
 Mono path[0] = 'C:/Users/verha/Documents/unity/6000.0.37f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Users/verha/Documents/unity/6000.0.37f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Users/verha/Documents/unity/6000.0.37f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56000
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56104
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Users/verha/Documents/unity/6000.0.37f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.008216 seconds.
-- Loaded All Assemblies, in  0.595 seconds
+Registered in 0.006972 seconds.
+- Loaded All Assemblies, in  0.666 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.461 seconds
-Domain Reload Profiling: 1049ms
-	BeginReloadAssembly (230ms)
+- Finished resetting the current domain, in  0.507 seconds
+Domain Reload Profiling: 1164ms
+	BeginReloadAssembly (241ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (55ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (82ms)
-	LoadAllAssembliesAndSetupDomain (208ms)
-		LoadAssemblies (223ms)
+	RebuildCommonClasses (62ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (89ms)
+	LoadAllAssembliesAndSetupDomain (249ms)
+		LoadAssemblies (230ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (203ms)
-			TypeCache.Refresh (201ms)
-				TypeCache.ScanAssembly (180ms)
+		AnalyzeDomain (244ms)
+			TypeCache.Refresh (242ms)
+				TypeCache.ScanAssembly (222ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (461ms)
+	FinalizeReload (507ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (417ms)
+		SetupLoadedEditorAssemblies (456ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (39ms)
-			SetLoadedEditorAssemblies (7ms)
-			BeforeProcessingInitializeOnLoad (71ms)
-			ProcessInitializeOnLoadAttributes (218ms)
-			ProcessInitializeOnLoadMethodAttributes (81ms)
+			InitializePlatformSupportModulesInManaged (48ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (83ms)
+			ProcessInitializeOnLoadAttributes (232ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -139,72 +139,64 @@ Domain Reload Profiling: 1049ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.426 seconds
+- Loaded All Assemblies, in  0.418 seconds
 Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.472 seconds
-Domain Reload Profiling: 891ms
-	BeginReloadAssembly (293ms)
+- Finished resetting the current domain, in  0.473 seconds
+Domain Reload Profiling: 882ms
+	BeginReloadAssembly (278ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
+		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (44ms)
-	RebuildCommonClasses (59ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (33ms)
-	LoadAllAssembliesAndSetupDomain (18ms)
-		LoadAssemblies (197ms)
+		CreateAndSetChildDomain (48ms)
+	RebuildCommonClasses (63ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (16ms)
+		LoadAssemblies (175ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (12ms)
-			TypeCache.Refresh (9ms)
-				TypeCache.ScanAssembly (3ms)
-			BuildScriptInfoCaches (1ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (2ms)
+			BuildScriptInfoCaches (2ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (473ms)
+	FinalizeReload (474ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (321ms)
+		SetupLoadedEditorAssemblies (313ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (174ms)
-			ProcessInitializeOnLoadMethodAttributes (38ms)
-			AfterProcessingInitializeOnLoad (17ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (169ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
+			AfterProcessingInitializeOnLoad (12ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (10ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
 Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 66 unused Assets / (36.2 KB). Loaded Objects now: 566.
 Memory consumption went from 54.4 MB to 54.4 MB.
-Total: 7.514900 ms (FindLiveObjects: 0.089900 ms CreateObjectMapping: 0.009900 ms MarkObjects: 7.227300 ms  DeleteObjects: 0.185600 ms)
+Total: 7.698500 ms (FindLiveObjects: 0.107000 ms CreateObjectMapping: 0.013000 ms MarkObjects: 7.410200 ms  DeleteObjects: 0.166200 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 310042.989512 seconds.
-  path: Assets/LowPolyVan/Materials/PlateBG.mat
-  artifactKey: Guid(af5eea0dbd40d734fb24dce39e267c72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/LowPolyVan/Materials/PlateBG.mat using Guid(af5eea0dbd40d734fb24dce39e267c72) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '95521467a923f81cee65a4a38aba8b3e') in 0.1778375 seconds
+  Time since last request: 165008.641696 seconds.
+  path: Assets/LowPolyVan/Models/Materials/phong3.mat
+  artifactKey: Guid(6244369dd4479fe4aa66a4c70832af98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LowPolyVan/Models/Materials/phong3.mat using Guid(6244369dd4479fe4aa66a4c70832af98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '52617a94b37fa497c5709bd9bf39028c') in 0.2125639 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000245 seconds.
-  path: Assets/LowPolyVan/Materials/LogoT.mat
-  artifactKey: Guid(59459740e48fea346bbc21ed107e4fef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/LowPolyVan/Materials/LogoT.mat using Guid(59459740e48fea346bbc21ed107e4fef) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6439601fa2dfc22206b7e2b20c76cf8a') in 0.0116552 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000122 seconds.
-  path: Assets/LowPolyVan/Materials/Wheel.mat
-  artifactKey: Guid(1ac0863b6d7c6d243849b7329e61b705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/LowPolyVan/Materials/Wheel.mat using Guid(1ac0863b6d7c6d243849b7329e61b705) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea6c7ec3f5aec889743dc3b2b15489e0') in 0.0109948 seconds
+  Time since last request: 0.000030 seconds.
+  path: Assets/LowPolyVan/Models/Materials/white.mat
+  artifactKey: Guid(636ef81769714374a94cfbad57a88ebd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LowPolyVan/Models/Materials/white.mat using Guid(636ef81769714374a94cfbad57a88ebd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73f6e20f1814590961ee8db296275224') in 0.0111198 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 

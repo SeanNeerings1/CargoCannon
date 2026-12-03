@@ -5,16 +5,16 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639311226537529610
-    m_Hash: 205969706
+      ticks: 639311285211551526
+    m_Hash: 667505191
   m_LockFileStatus:
     m_FilePath: C:/Users/verha/Documents/CargoCannon/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639311226580565465
-    m_Hash: 3025046548
+      ticks: 639311285211564419
+    m_Hash: 2904195732
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
