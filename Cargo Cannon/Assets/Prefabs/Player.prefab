@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 5244272323407370997}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.057723522, y: -0.202, z: 2.345}
+  m_LocalPosition: {x: 0.057723522, y: -0.202, z: 1.68}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -207,6 +207,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mouseSensitivity: 100
   playerBody: {fileID: 4459377727709123566}
+  interactRange: 3
 --- !u!114 &3391890487095221488
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -219,7 +220,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03b8711116906bb43b79bcbd6c0b9231, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _distance: 5
+  _distance: 2
   _boxPosition: {fileID: 5244272323407370997}
 --- !u!1 &6535410454116303682
 GameObject:
